@@ -8,7 +8,7 @@ Aplikasi catatan sederhana yang dibuat untuk mempermudah penyimpanan ide dan tug
 
 ## Struktur Database
 Aplikasi ini menggunakan dua tabel utama:
-1. **tabel pengguna (users):** Digunakan untuk sistem autentikasi (login/register).
+1. **tabel pengguna (users):** Digunakan untuk sistem autentikasi (login/daftar).
 2. **tabel catatan:** Digunakan untuk menyimpan isi catatan pengguna.
 
 ## Catatan Tambahan
